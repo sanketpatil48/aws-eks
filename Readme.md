@@ -57,4 +57,4 @@ This project demonstrates how to provision and manage a fully functional, produc
 To avoid incurring unnecessary AWS charges, destroy all provisioned infrastructure:
 ```bash
 terraform destroy -auto-approve
-```
+```.
